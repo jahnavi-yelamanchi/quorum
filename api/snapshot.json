@@ -1,619 +1,427 @@
 [
   {
-    "id": "dob-job-100300130",
-    "title": "DOB filing 100300130",
+    "id": "dob-job-100111638",
+    "title": "DOB filing 100111638",
     "category": "development",
-    "address": "300 EAST   40 STREET",
-    "status": "approved",
+    "address": "800 3 AVENUE",
+    "status": "closed",
     "confidence": 99,
-    "evidence": "",
-    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100300130%27",
+    "evidence": "FIRE RATE EXISTING PARTITIONS TO COMPLY WITH THE REQUIREMENTS FOR LL5/73 NO CHANGE IN USE EGRESS OR OCCUPANCY.",
+    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100111638%27",
     "lifecycle": [
       {
-        "item_id": "dob-job-100300130",
-        "date": "1991-08-16",
+        "item_id": "dob-job-100111638",
+        "date": "1991-10-29",
+        "state": "closed",
+        "excerpt": "FIRE RATE EXISTING PARTITIONS TO COMPLY WITH THE REQUIREMENTS FOR LL5/73 NO CHANGE IN USE EGRESS OR OCCUPANCY."
+      }
+    ],
+    "aliases": [
+      "dob filing 100111638"
+    ],
+    "case_numbers": [
+      "dob job 100111638"
+    ],
+    "organizations": [
+      "cross brown c o 800 3rd ave",
+      "louis morandi"
+    ],
+    "bbl": "1013040033",
+    "longitude": -73.971161,
+    "latitude": 40.755292,
+    "geo_confidence": 99
+  },
+  {
+    "id": "dob-job-100804523",
+    "title": "DOB filing 100804523",
+    "category": "development",
+    "address": "780 THIRD AVENUE",
+    "status": "closed",
+    "confidence": 99,
+    "evidence": "HVAC SPRINKLER AND PLUMBING CHANGES. NO CHANGE TO USE EGRESS OR OCCUPANCY.",
+    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100804514%27",
+    "lifecycle": [
+      {
+        "item_id": "dob-job-100804523",
+        "date": "1994-03-29",
         "state": "approved",
-        "excerpt": ""
-      }
-    ],
-    "aliases": [
-      "dob filing 100300130"
-    ],
-    "case_numbers": [
-      "dob job 100300130"
-    ],
-    "organizations": [
-      "neil carnow",
-      "rose associates"
-    ],
-    "bbl": "1009457501",
-    "longitude": -73.973528,
-    "latitude": 40.748013,
-    "geo_confidence": 99
-  },
-  {
-    "id": "dob-job-100392576",
-    "title": "DOB filing 100392576",
-    "category": "development",
-    "address": "Address unresolved",
-    "status": "approved",
-    "confidence": 82,
-    "evidence": "",
-    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100392576%27",
-    "lifecycle": [
-      {
-        "item_id": "dob-job-100392576",
-        "date": "1992-03-12",
-        "state": "approved",
-        "excerpt": ""
-      }
-    ],
-    "aliases": [
-      "dob filing 100392576"
-    ],
-    "case_numbers": [
-      "dob job 100392576"
-    ],
-    "organizations": [
-      "franco del tin",
-      "nyc parks and recreation"
-    ],
-    "bbl": "1009810002",
-    "longitude": -73.976159,
-    "latitude": 40.736137,
-    "geo_confidence": 99
-  },
-  {
-    "id": "dob-job-100451119",
-    "title": "DOB filing 100451119",
-    "category": "development",
-    "address": "733 3 AVENUE",
-    "status": "scheduled",
-    "confidence": 99,
-    "evidence": "MODIFICATION OF HVAC DUCTS ON PARTIAL 7TH FLOOR.",
-    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100451119%27",
-    "lifecycle": [
-      {
-        "item_id": "dob-job-100451119",
-        "date": "1992-07-17",
-        "state": "scheduled",
-        "excerpt": "MODIFICATION OF HVAC DUCTS ON PARTIAL 7TH FLOOR."
-      }
-    ],
-    "aliases": [
-      "dob filing 100451119"
-    ],
-    "case_numbers": [
-      "dob job 100451119"
-    ],
-    "organizations": [
-      "733 properties inc",
-      "martin haber"
-    ],
-    "bbl": "1013190047",
-    "longitude": -73.972753,
-    "latitude": 40.753074,
-    "geo_confidence": 99
-  },
-  {
-    "id": "dob-job-101291745",
-    "title": "DOB filing 101291745",
-    "category": "development",
-    "address": "57 LEXINGTON AVENUE",
-    "status": "closed",
-    "confidence": 99,
-    "evidence": "",
-    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27101291745%27",
-    "lifecycle": [
-      {
-        "item_id": "dob-job-101291745",
-        "date": "1998-02-17",
-        "state": "closed",
-        "excerpt": ""
-      }
-    ],
-    "aliases": [
-      "dob filing 101291745"
-    ],
-    "case_numbers": [
-      "dob job 101291745"
-    ],
-    "organizations": [
-      "richard kamholtz",
-      "the dormintory authority of ny"
-    ],
-    "bbl": "1008800024",
-    "longitude": -73.984079,
-    "latitude": 40.740102,
-    "geo_confidence": 99
-  },
-  {
-    "id": "dob-job-102816311",
-    "title": "DOB filing 102816311",
-    "category": "development",
-    "address": "Address unresolved",
-    "status": "scheduled",
-    "confidence": 82,
-    "evidence": "",
-    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27102816311%27",
-    "lifecycle": [
-      {
-        "item_id": "dob-job-102816311",
-        "date": "2000-10-23",
-        "state": "scheduled",
-        "excerpt": ""
-      }
-    ],
-    "aliases": [
-      "dob filing 102816311"
-    ],
-    "case_numbers": [
-      "dob job 102816311"
-    ],
-    "organizations": [
-      "bpp pcv owner llc",
-      "laszlo bodak"
-    ],
-    "bbl": "1009720001",
-    "longitude": -73.974595,
-    "latitude": 40.730109,
-    "geo_confidence": 99
-  },
-  {
-    "id": "dob-job-102739486",
-    "title": "DOB filing 102739486",
-    "category": "development",
-    "address": "205 EAST   45 STREET",
-    "status": "closed",
-    "confidence": 99,
-    "evidence": "",
-    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27102739486%27",
-    "lifecycle": [
-      {
-        "item_id": "dob-job-102739486",
-        "date": "2000-12-28",
-        "state": "closed",
-        "excerpt": ""
-      }
-    ],
-    "aliases": [
-      "dob filing 102739486"
-    ],
-    "case_numbers": [
-      "dob job 102739486"
-    ],
-    "organizations": [
-      "alexico mgt group",
-      "tobby romano"
-    ],
-    "bbl": "1013197503",
-    "longitude": -73.972642,
-    "latitude": 40.752531,
-    "geo_confidence": 99
-  },
-  {
-    "id": "dob-job-102703549",
-    "title": "DOB filing 102703549",
-    "category": "development",
-    "address": "150 EAST   42 STREET",
-    "status": "closed",
-    "confidence": 99,
-    "evidence": "INSTALLATION OF TWO AUXILLARY FIRE HOSE RACKS ON SUB-CELLAR FLOOR AS PER PLANS FILED HEREWITH.",
-    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27102703567%27",
-    "lifecycle": [
-      {
-        "item_id": "dob-job-102703549",
-        "date": "2001-01-17",
-        "state": "closed",
-        "excerpt": "INSTALL PARTITIONS AS SHOWN ON PLANS FIL ED HEREWITH,NO CHANGE IN USE,OC UPANCY,EGRESS OR LL#5 COMPLIANCE."
+        "excerpt": "STROBE EXIST LIGHTS MODIFICATION TO EXIS TING FIRE ALARM SYSTEM."
       },
       {
-        "item_id": "dob-job-102703549",
-        "date": "2013-12-12",
+        "item_id": "dob-job-100804523",
+        "date": "1995-08-28",
         "state": "closed",
-        "excerpt": "INSTALLATION OF TWO AUXILLARY FIRE HOSE RACKS ON SUB-CELLAR FLOOR AS PER PLANS FILED HEREWITH."
+        "excerpt": "INTERIOR RENOVATION PARTITIONS &amp; CEILING S. NO CHANGE TO USE EGRESS OR OCCUPANCY."
+      },
+      {
+        "item_id": "dob-job-100804523",
+        "date": "1995-08-28",
+        "state": "closed",
+        "excerpt": "HVAC SPRINKLER AND PLUMBING CHANGES. NO CHANGE TO USE EGRESS OR OCCUPANCY."
       }
     ],
     "aliases": [
-      "dob filing 102703549",
-      "dob filing 102703567"
+      "dob filing 100804514",
+      "dob filing 100804523"
     ],
     "case_numbers": [
-      "dob job 102703549",
-      "dob job 102703567"
+      "dob job 100804514",
+      "dob job 100804523"
     ],
     "organizations": [
-      "hiro real estate co",
-      "martin rich",
-      "michael gerazounis"
+      "780 3 ave assoc",
+      "cyril grant",
+      "robert dercetor",
+      "robert derector"
     ],
-    "bbl": "1012967502",
-    "longitude": -73.975815,
-    "latitude": 40.751335,
+    "bbl": "1013030033",
+    "longitude": -73.971619,
+    "latitude": 40.754669,
     "geo_confidence": 99
   },
   {
-    "id": "dob-job-101991800",
-    "title": "DOB filing 101991800",
+    "id": "dob-job-100804024",
+    "title": "DOB filing 100804024",
     "category": "development",
-    "address": "215 EAST   23 STREET",
+    "address": "979 3 AVENUE",
     "status": "closed",
     "confidence": 99,
-    "evidence": "CONSTRUCTION NEW FOUNDATION AND ERECT FR AMING FOR NEW RESIDENTIAL BUILD NG",
-    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27101991800%27",
+    "evidence": "RE-ARRANGE SOME PARTITIONS &amp; HUNG CEILING ON 6TH FLOOR. NO CHANGE IN USE, EGRESS OR OCCUPANCY.",
+    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100804042%27",
     "lifecycle": [
       {
-        "item_id": "dob-job-101991800",
-        "date": "2002-09-24",
-        "state": "closed",
-        "excerpt": "CONSTRUCTION NEW FOUNDATION AND ERECT FR AMING FOR NEW RESIDENTIAL BUILD NG"
-      }
-    ],
-    "aliases": [
-      "dob filing 101991800"
-    ],
-    "case_numbers": [
-      "dob job 101991800"
-    ],
-    "organizations": [
-      "215 e 23 st llc c o gershon c",
-      "neil wexler"
-    ],
-    "bbl": "1009040010",
-    "longitude": -73.982582,
-    "latitude": 40.738603,
-    "geo_confidence": 99
-  },
-  {
-    "id": "dob-job-104155717",
-    "title": "DOB filing 104155717",
-    "category": "development",
-    "address": "981 3 AVENUE",
-    "status": "scheduled",
-    "confidence": 99,
-    "evidence": "",
-    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27104155717%27",
-    "lifecycle": [
+        "item_id": "dob-job-100804024",
+        "date": "1994-03-29",
+        "state": "approved",
+        "excerpt": "ADDITIONAL SPEAKERS &amp; STROBES CONNECTED TO EXISTING CLASS E SYSTEM. NO CHANGE IN USE, EGRESS OR OCCUPANCY."
+      },
       {
-        "item_id": "dob-job-104155717",
-        "date": "2005-07-07",
+        "item_id": "dob-job-100804024",
+        "date": "1994-04-19",
+        "state": "approved",
+        "excerpt": "RE-ARRANGE SPRINKLER HEADS FOR NEW PARTITION LAYOUT. NO CHANGE IN USE, EGRESS OR OCCUPANCY."
+      },
+      {
+        "item_id": "dob-job-100804024",
+        "date": "1994-04-22",
         "state": "scheduled",
-        "excerpt": ""
+        "excerpt": "RE-ARRANGE SPRINKLER HDS FOR NEW LAYOUT  NO CHANGE IN USE, EGRESS OR OCC UPANCY"
+      },
+      {
+        "item_id": "dob-job-100804024",
+        "date": "1994-11-02",
+        "state": "closed",
+        "excerpt": "RELOCATE STORAGE ROOM DOOR MINOR PARTITI ON WORK NEW HUNG CEILING. NO CHANGE IN UES EGRESS OR OCCUPANCY."
+      },
+      {
+        "item_id": "dob-job-100804024",
+        "date": "1995-09-08",
+        "state": "closed",
+        "excerpt": "RE-ARRANGE SOME PARTITIONS &amp; HUNG CEILING ON 6TH FLOOR. NO CHANGE IN USE, EGRESS OR OCCUPANCY."
       }
     ],
     "aliases": [
-      "dob filing 104155717"
+      "dob filing 100804006",
+      "dob filing 100804015",
+      "dob filing 100804024",
+      "dob filing 100804033",
+      "dob filing 100804042"
     ],
     "case_numbers": [
-      "dob job 104155717"
+      "dob job 100804006",
+      "dob job 100804015",
+      "dob job 100804024",
+      "dob job 100804033",
+      "dob job 100804042"
     ],
     "organizations": [
-      "phillip labue",
-      "recess restaurant inc"
+      "hanns kircheis",
+      "merchandis mart properties inc",
+      "merchandise mart prop",
+      "merchandise mart properties inc"
     ],
-    "bbl": "1013320048",
-    "longitude": -73.966783,
-    "latitude": 40.761258,
+    "bbl": "1013320001",
+    "longitude": -73.96696,
+    "latitude": 40.761013,
     "geo_confidence": 99
   },
   {
-    "id": "dob-job-104536414",
-    "title": "DOB filing 104536414",
+    "id": "dob-job-100803953",
+    "title": "DOB filing 100803953",
     "category": "development",
-    "address": "303 EAST   51 STREET",
+    "address": "Address unresolved",
+    "status": "scheduled",
+    "confidence": 82,
+    "evidence": "ERECT DEBRIS CHUTE 40FT HIGH IN CONJUNCTION WITH LOCAL LAW 10 WORK. NO CHNAGE IN USE EGRESS OR OCCUPANCY IS INVOLVED WITH THIS APPL.",
+    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100803953%27",
+    "lifecycle": [
+      {
+        "item_id": "dob-job-100803953",
+        "date": "1994-04-14",
+        "state": "scheduled",
+        "excerpt": "ERECT DEBRIS CHUTE 40FT HIGH IN CONJUNCTION WITH LOCAL LAW 10 WORK. NO CHNAGE IN USE EGRESS OR OCCUPANCY IS INVOLVED WITH THIS APPL."
+      }
+    ],
+    "aliases": [
+      "dob filing 100803953"
+    ],
+    "case_numbers": [
+      "dob job 100803953"
+    ],
+    "organizations": [
+      "mark heydt",
+      "sutton sq inc"
+    ],
+    "bbl": "1013720036",
+    "longitude": -73.960085,
+    "latitude": 40.757986,
+    "geo_confidence": 99
+  },
+  {
+    "id": "dob-job-100803971",
+    "title": "DOB filing 100803971",
+    "category": "development",
+    "address": "Address unresolved",
+    "status": "scheduled",
+    "confidence": 82,
+    "evidence": "ERECT APPROX 30 FT OF HEAVY DUTY SIDE WALK SHED BSA NO 351-74 SM IN CONJ.WITH LL10 WORK. NO CHANGE IN USE EGRESS OR OCCUPANCY IS INVOLVED AND WILL COMPLY WITH LL33/91.",
+    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100803971%27",
+    "lifecycle": [
+      {
+        "item_id": "dob-job-100803971",
+        "date": "1994-04-14",
+        "state": "scheduled",
+        "excerpt": "ERECT APPROX 30 FT OF HEAVY DUTY SIDE WALK SHED BSA NO 351-74 SM IN CONJ.WITH LL10 WORK. NO CHANGE IN USE EGRESS OR OCCUPANCY IS INVOLVED AND WILL COMPLY WITH LL33/91."
+      }
+    ],
+    "aliases": [
+      "dob filing 100803971"
+    ],
+    "case_numbers": [
+      "dob job 100803971"
+    ],
+    "organizations": [
+      "mark heydt",
+      "sutton sq inc"
+    ],
+    "bbl": "1013720036",
+    "longitude": -73.960085,
+    "latitude": 40.757986,
+    "geo_confidence": 99
+  },
+  {
+    "id": "dob-job-100803864",
+    "title": "DOB filing 100803864",
+    "category": "development",
+    "address": "845 3 AVENUE",
     "status": "closed",
     "confidence": 99,
-    "evidence": "SIDEWAL SHED",
-    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27104536414%27",
+    "evidence": "DEMOLISH AND CONTRUCT NEW INTERIOR PARTITIONS AND HUNG CEILIN AT 5TH FLOOR AS SHOWN. NO CHANGE IN USE, OCCUPANCY OR EGRESS.",
+    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100803864%27",
     "lifecycle": [
       {
-        "item_id": "dob-job-104536414",
-        "date": "2006-10-31",
+        "item_id": "dob-job-100803864",
+        "date": "1994-05-03",
+        "state": "scheduled",
+        "excerpt": "MODIFICATION TO EXISTING MECHANICAL VENTILATION SYSTEM AND PLUMBING SYSTEM AT 5TH FLOOR AS SHOWN. NO CHANGE IN USE, OCCUPANCY OR EGRESS."
+      },
+      {
+        "item_id": "dob-job-100803864",
+        "date": "1994-07-19",
         "state": "closed",
-        "excerpt": "SIDEWAL SHED"
+        "excerpt": "DEMOLISH AND CONTRUCT NEW INTERIOR PARTITIONS AND HUNG CEILIN AT 5TH FLOOR AS SHOWN. NO CHANGE IN USE, OCCUPANCY OR EGRESS."
       }
     ],
     "aliases": [
-      "dob filing 104536414"
+      "dob filing 100803864"
     ],
     "case_numbers": [
-      "dob job 104536414"
+      "dob job 100803864"
     ],
     "organizations": [
-      "east 51st street associates llc",
-      "philip schwab"
+      "fred lindquist",
+      "robert nielsen",
+      "rudin mgmt co inc agents"
     ],
-    "bbl": "1013447503",
-    "longitude": -73.96789,
-    "latitude": 40.755439,
+    "bbl": "1013250001",
+    "longitude": -73.970128,
+    "latitude": 40.756688,
     "geo_confidence": 99
   },
   {
-    "id": "dob-job-103981318",
-    "title": "DOB filing 103981318",
+    "id": "dob-job-100807548",
+    "title": "DOB filing 100807548",
     "category": "development",
-    "address": "21 BEEKMAN PLACE",
-    "status": "scheduled",
+    "address": "275 MADISON AVENUE",
+    "status": "closed",
     "confidence": 99,
-    "evidence": "",
-    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27103981318%27",
+    "evidence": "CONSTRUCTION OF NEW PARTITIONS AND HUNG CEILING AS SHOWN. NO CHANGE IN USE, OCCUPANCY OR EGRESS",
+    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100807548%27",
     "lifecycle": [
       {
-        "item_id": "dob-job-103981318",
-        "date": "2007-01-04",
+        "item_id": "dob-job-100807548",
+        "date": "1994-05-12",
         "state": "scheduled",
-        "excerpt": ""
+        "excerpt": "MODIFY EXISTING HVAC SYSTEM AND INSTALL NEW PLUMBING FIXTURES AS SHOWN NO CHANGE IN USE, OCCUPANCY OR EGRESS."
+      },
+      {
+        "item_id": "dob-job-100807548",
+        "date": "1994-07-27",
+        "state": "closed",
+        "excerpt": "CONSTRUCTION OF NEW PARTITIONS AND HUNG CEILING AS SHOWN. NO CHANGE IN USE, OCCUPANCY OR EGRESS"
       }
     ],
     "aliases": [
-      "dob filing 103981318"
+      "dob filing 100807548"
     ],
     "case_numbers": [
-      "dob job 103981318"
+      "dob job 100807548"
     ],
     "organizations": [
-      "ainsley ferraro",
-      "n a"
+      "bruce lilker",
+      "ludwig goldsmith",
+      "rose assoc inc"
     ],
-    "bbl": "1013610117",
-    "longitude": -73.964545,
-    "latitude": 40.753311,
+    "bbl": "1008690054",
+    "longitude": -73.980369,
+    "latitude": 40.751303,
     "geo_confidence": 99
   },
   {
-    "id": "dob-job-104935527",
-    "title": "DOB filing 104935527",
+    "id": "dob-job-100804612",
+    "title": "DOB filing 100804612",
     "category": "development",
-    "address": "145 LEXINGTON AVENUE",
-    "status": "scheduled",
+    "address": "747 THIRD AVENUE",
+    "status": "closed",
     "confidence": 99,
-    "evidence": "",
-    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27104935527%27",
+    "evidence": "PROPOSED TO DEMOLISH EXISTING PARTITIONS  AND DOORS ON THE 4TH FLR. PROP SED TO ERECT NEW PARTITIONS, CEILING AND DOORS. NO CHANGE TO USE, EGRESS OR OCCU ANCY",
+    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100804612%27",
     "lifecycle": [
       {
-        "item_id": "dob-job-104935527",
-        "date": "2008-02-26",
-        "state": "scheduled",
-        "excerpt": ""
+        "item_id": "dob-job-100804612",
+        "date": "1994-05-16",
+        "state": "closed",
+        "excerpt": "PROPOSED TO DEMOLISH EXISTING PARTITIONS  AND DOORS ON THE 4TH FLR. PROP SED TO ERECT NEW PARTITIONS, CEILING AND DOORS. NO CHANGE TO USE, EGRESS OR OCCU ANCY"
       }
     ],
     "aliases": [
-      "dob filing 104935527"
+      "dob filing 100804612"
     ],
     "case_numbers": [
-      "dob job 104935527"
+      "dob job 100804612"
     ],
     "organizations": [
-      "143 145 lexington llc",
-      "manuel glas"
+      "daniel montroy",
+      "sage realty corp"
     ],
-    "bbl": "1008857502",
-    "longitude": -73.981819,
-    "latitude": 40.743508,
+    "bbl": "1013200046",
+    "longitude": -73.972511,
+    "latitude": 40.753409,
     "geo_confidence": 99
   },
   {
-    "id": "dob-job-120008482",
-    "title": "DOB filing 120008482",
+    "id": "dob-job-100804257",
+    "title": "DOB filing 100804257",
     "category": "development",
-    "address": "480 3 AVENUE",
+    "address": "22 EAST   38 STREET",
     "status": "approved",
     "confidence": 99,
-    "evidence": "",
-    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27120008482%27",
+    "evidence": "FILING HEREWITH FIRE PROTECTION PLAN.",
+    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100804257%27",
     "lifecycle": [
       {
-        "item_id": "dob-job-120008482",
-        "date": "2009-04-07",
+        "item_id": "dob-job-100804257",
+        "date": "1994-06-02",
         "state": "approved",
-        "excerpt": ""
+        "excerpt": "FILING HEREWITH FIRE PROTECTION PLAN."
       }
     ],
     "aliases": [
-      "dob filing 120008482"
+      "dob filing 100804257"
     ],
     "case_numbers": [
-      "dob job 120008482"
+      "dob job 100804257"
     ],
     "organizations": [
-      "mcdonalds usa llc",
-      "robert goldman"
+      "harold buttrick",
+      "migdal madison"
     ],
-    "bbl": "1008880042",
-    "longitude": -73.978791,
-    "latitude": 40.744825,
+    "bbl": "1008670055",
+    "longitude": -73.980897,
+    "latitude": 40.750177,
     "geo_confidence": 99
   },
   {
-    "id": "dob-job-120594222",
-    "title": "DOB filing 120594222",
+    "id": "dob-job-100804391",
+    "title": "DOB filing 100804391",
     "category": "development",
-    "address": "540 1 AVENUE",
-    "status": "scheduled",
+    "address": "333 EAST   38 STREET",
+    "status": "closed",
     "confidence": 99,
-    "evidence": "",
-    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27120594222%27",
+    "evidence": "PARTITION &amp; HVAC MODIFICATION ON PART OF 8TH FL. NO CHANGE TO USE EGRESS OR OCCUPANCY.",
+    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100804382%27",
     "lifecycle": [
       {
-        "item_id": "dob-job-120594222",
-        "date": "2012-08-02",
+        "item_id": "dob-job-100804391",
+        "date": "1994-08-10",
         "state": "scheduled",
-        "excerpt": ""
+        "excerpt": "RELOCATED SPRINKLER HEADS ON PART OF THE 8TH FLOOR."
+      },
+      {
+        "item_id": "dob-job-100804391",
+        "date": "1995-01-31",
+        "state": "closed",
+        "excerpt": "PARTITION &amp; HVAC MODIFICATION ON PART OF 8TH FL. NO CHANGE TO USE EGRESS OR OCCUPANCY."
       }
     ],
     "aliases": [
-      "dob filing 120594222"
+      "dob filing 100804382",
+      "dob filing 100804391"
     ],
     "case_numbers": [
-      "dob job 120594222"
+      "dob job 100804382",
+      "dob job 100804391"
     ],
     "organizations": [
-      "barry erenberg",
-      "new york university medical cent"
+      "671 1 rlty co",
+      "671 1 st rlty",
+      "abraham gutman"
     ],
-    "bbl": "1009620108",
-    "longitude": -73.974757,
-    "latitude": 40.742066,
+    "bbl": "1009447502",
+    "longitude": -73.972752,
+    "latitude": 40.746767,
     "geo_confidence": 99
   },
   {
-    "id": "dob-job-122402453",
-    "title": "DOB filing 122402453",
+    "id": "dob-job-100804587",
+    "title": "DOB filing 100804587",
     "category": "development",
-    "address": "300 EAST 55TH STREET",
+    "address": "641 LEXINGTON AVENUE",
     "status": "closed",
     "confidence": 99,
-    "evidence": "MECHANICAL AND PLUMBING WORK AS SHOWN ON PLANS FILED HEREWITH.",
-    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27122402453%27",
+    "evidence": "ADDITIONS TO CLASS \"E\" SYSTEM:  LOCAL LA W #58; DUCT DETECTOR; DOOR RELE SE ; AREA DETECTORS.",
+    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100804587%27",
     "lifecycle": [
       {
-        "item_id": "dob-job-122402453",
-        "date": "2019-06-19",
+        "item_id": "dob-job-100804587",
+        "date": "1996-02-09",
         "state": "closed",
-        "excerpt": "MECHANICAL AND PLUMBING WORK AS SHOWN ON PLANS FILED HEREWITH."
+        "excerpt": "ADDITIONS TO CLASS \"E\" SYSTEM:  LOCAL LA W #58; DUCT DETECTOR; DOOR RELE SE ; AREA DETECTORS."
       }
     ],
     "aliases": [
-      "dob filing 122402453"
+      "dob filing 100804587"
     ],
     "case_numbers": [
-      "dob job 122402453"
+      "dob job 100804587"
     ],
     "organizations": [
-      "gaetano d antonio",
-      "n a"
+      "lloyd estin",
+      "rudin mgmt co inc agents for"
     ],
-    "bbl": "1013477501",
-    "longitude": -73.966297,
-    "latitude": 40.757912,
-    "geo_confidence": 99
-  },
-  {
-    "id": "dob-job-121190567",
-    "title": "DOB filing 121190567",
-    "category": "development",
-    "address": "135 EAST 47 STREET",
-    "status": "scheduled",
-    "confidence": 99,
-    "evidence": "FILING HEREWITH SOE PLANS.",
-    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27121190567%27",
-    "lifecycle": [
-      {
-        "item_id": "dob-job-121190567",
-        "date": "2020-09-09",
-        "state": "scheduled",
-        "excerpt": "FILING HEREWITH SOE PLANS."
-      }
-    ],
-    "aliases": [
-      "dob filing 121190567"
-    ],
-    "case_numbers": [
-      "dob job 121190567"
-    ],
-    "organizations": [
-      "ghanshyam patel",
-      "lex 47th development owner llc"
-    ],
-    "bbl": "1013020025",
-    "longitude": -73.973345,
-    "latitude": 40.754466,
-    "geo_confidence": 99
-  },
-  {
-    "id": "dob-job-123116225",
-    "title": "DOB filing 123116225",
-    "category": "development",
-    "address": "522 1ST AVENUE",
-    "status": "closed",
-    "confidence": 99,
-    "evidence": "HEREWITH FILING FOR MECHANICAL MODIFICATIONS AS PER PLANS.",
-    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27123116225%27",
-    "lifecycle": [
-      {
-        "item_id": "dob-job-123116225",
-        "date": "2020-12-16",
-        "state": "closed",
-        "excerpt": "HEREWITH FILING FOR MECHANICAL MODIFICATIONS AS PER PLANS."
-      }
-    ],
-    "aliases": [
-      "dob filing 123116225"
-    ],
-    "case_numbers": [
-      "dob job 123116225"
-    ],
-    "organizations": [
-      "anthony montalto",
-      "new york university medical cent"
-    ],
-    "bbl": "1009620080",
-    "longitude": -73.975172,
-    "latitude": 40.741492,
-    "geo_confidence": 99
-  },
-  {
-    "id": "dob-job-120745499",
-    "title": "DOB filing 120745499",
-    "category": "development",
-    "address": "128 EAST 45 STREET",
-    "status": "closed",
-    "confidence": 99,
-    "evidence": "FOUNDATION WORK FOR NEW BUILDING",
-    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27120745499%27",
-    "lifecycle": [
-      {
-        "item_id": "dob-job-120745499",
-        "date": "2021-10-25",
-        "state": "closed",
-        "excerpt": "FOUNDATION WORK FOR NEW BUILDING"
-      }
-    ],
-    "aliases": [
-      "dob filing 120745499"
-    ],
-    "case_numbers": [
-      "dob job 120745499"
-    ],
-    "organizations": [
-      "451 lexington realty llc",
-      "john baranello jr"
-    ],
-    "bbl": "1012997501",
-    "longitude": -73.974413,
-    "latitude": 40.753259,
-    "geo_confidence": 99
-  },
-  {
-    "id": "dob-job-104376890",
-    "title": "DOB filing 104376890",
-    "category": "development",
-    "address": "340 EAST   23 STREET",
-    "status": "closed",
-    "confidence": 99,
-    "evidence": "",
-    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27104376890%27",
-    "lifecycle": [
-      {
-        "item_id": "dob-job-104376890",
-        "date": "2025-11-05",
-        "state": "closed",
-        "excerpt": ""
-      }
-    ],
-    "aliases": [
-      "dob filing 104376890"
-    ],
-    "case_numbers": [
-      "dob job 104376890"
-    ],
-    "organizations": [
-      "randolph gerner",
-      "victor homes"
-    ],
-    "bbl": "1009287503",
-    "longitude": -73.979915,
-    "latitude": 40.737458,
+    "bbl": "1013097503",
+    "longitude": -73.970422,
+    "latitude": 40.759137,
     "geo_confidence": 99
   }
 ]
