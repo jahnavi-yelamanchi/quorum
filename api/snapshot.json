@@ -1,63 +1,31 @@
 [
   {
-    "id": "dob-job-100111638",
-    "title": "DOB filing 100111638",
-    "category": "development",
-    "address": "800 3 AVENUE",
-    "status": "closed",
-    "confidence": 99,
-    "evidence": "FIRE RATE EXISTING PARTITIONS TO COMPLY WITH THE REQUIREMENTS FOR LL5/73 NO CHANGE IN USE EGRESS OR OCCUPANCY.",
-    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100111638%27",
-    "lifecycle": [
-      {
-        "item_id": "dob-job-100111638",
-        "date": "1991-10-29",
-        "state": "closed",
-        "excerpt": "FIRE RATE EXISTING PARTITIONS TO COMPLY WITH THE REQUIREMENTS FOR LL5/73 NO CHANGE IN USE EGRESS OR OCCUPANCY."
-      }
-    ],
-    "aliases": [
-      "dob filing 100111638"
-    ],
-    "case_numbers": [
-      "dob job 100111638"
-    ],
-    "organizations": [
-      "cross brown c o 800 3rd ave",
-      "louis morandi"
-    ],
-    "bbl": "1013040033",
-    "longitude": -73.971161,
-    "latitude": 40.755292,
-    "geo_confidence": 99
-  },
-  {
     "id": "dob-job-100804523",
     "title": "DOB filing 100804523",
     "category": "development",
     "address": "780 THIRD AVENUE",
     "status": "closed",
     "confidence": 99,
-    "evidence": "HVAC SPRINKLER AND PLUMBING CHANGES. NO CHANGE TO USE EGRESS OR OCCUPANCY.",
+    "evidence": "",
     "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100804514%27",
     "lifecycle": [
       {
         "item_id": "dob-job-100804523",
         "date": "1994-03-29",
         "state": "approved",
-        "excerpt": "STROBE EXIST LIGHTS MODIFICATION TO EXIS TING FIRE ALARM SYSTEM."
+        "excerpt": ""
       },
       {
         "item_id": "dob-job-100804523",
         "date": "1995-08-28",
         "state": "closed",
-        "excerpt": "INTERIOR RENOVATION PARTITIONS &amp; CEILING S. NO CHANGE TO USE EGRESS OR OCCUPANCY."
+        "excerpt": ""
       },
       {
         "item_id": "dob-job-100804523",
         "date": "1995-08-28",
         "state": "closed",
-        "excerpt": "HVAC SPRINKLER AND PLUMBING CHANGES. NO CHANGE TO USE EGRESS OR OCCUPANCY."
+        "excerpt": ""
       }
     ],
     "aliases": [
@@ -86,38 +54,38 @@
     "address": "979 3 AVENUE",
     "status": "closed",
     "confidence": 99,
-    "evidence": "RE-ARRANGE SOME PARTITIONS &amp; HUNG CEILING ON 6TH FLOOR. NO CHANGE IN USE, EGRESS OR OCCUPANCY.",
+    "evidence": "",
     "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100804042%27",
     "lifecycle": [
       {
         "item_id": "dob-job-100804024",
         "date": "1994-03-29",
         "state": "approved",
-        "excerpt": "ADDITIONAL SPEAKERS &amp; STROBES CONNECTED TO EXISTING CLASS E SYSTEM. NO CHANGE IN USE, EGRESS OR OCCUPANCY."
+        "excerpt": ""
       },
       {
         "item_id": "dob-job-100804024",
         "date": "1994-04-19",
         "state": "approved",
-        "excerpt": "RE-ARRANGE SPRINKLER HEADS FOR NEW PARTITION LAYOUT. NO CHANGE IN USE, EGRESS OR OCCUPANCY."
+        "excerpt": ""
       },
       {
         "item_id": "dob-job-100804024",
         "date": "1994-04-22",
         "state": "scheduled",
-        "excerpt": "RE-ARRANGE SPRINKLER HDS FOR NEW LAYOUT  NO CHANGE IN USE, EGRESS OR OCC UPANCY"
+        "excerpt": ""
       },
       {
         "item_id": "dob-job-100804024",
         "date": "1994-11-02",
         "state": "closed",
-        "excerpt": "RELOCATE STORAGE ROOM DOOR MINOR PARTITI ON WORK NEW HUNG CEILING. NO CHANGE IN UES EGRESS OR OCCUPANCY."
+        "excerpt": ""
       },
       {
         "item_id": "dob-job-100804024",
         "date": "1995-09-08",
         "state": "closed",
-        "excerpt": "RE-ARRANGE SOME PARTITIONS &amp; HUNG CEILING ON 6TH FLOOR. NO CHANGE IN USE, EGRESS OR OCCUPANCY."
+        "excerpt": ""
       }
     ],
     "aliases": [
@@ -146,20 +114,52 @@
     "geo_confidence": 99
   },
   {
+    "id": "dob-job-100803659",
+    "title": "DOB filing 100803659",
+    "category": "development",
+    "address": "336 1 AVENUE",
+    "status": "scheduled",
+    "confidence": 99,
+    "evidence": "",
+    "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100803659%27",
+    "lifecycle": [
+      {
+        "item_id": "dob-job-100803659",
+        "date": "1994-04-08",
+        "state": "scheduled",
+        "excerpt": ""
+      }
+    ],
+    "aliases": [
+      "dob filing 100803659"
+    ],
+    "case_numbers": [
+      "dob job 100803659"
+    ],
+    "organizations": [
+      "joseph devita",
+      "met life ins co inc"
+    ],
+    "bbl": "1009720001",
+    "longitude": -73.98001,
+    "latitude": 40.734637,
+    "geo_confidence": 99
+  },
+  {
     "id": "dob-job-100803953",
     "title": "DOB filing 100803953",
     "category": "development",
     "address": "Address unresolved",
     "status": "scheduled",
     "confidence": 82,
-    "evidence": "ERECT DEBRIS CHUTE 40FT HIGH IN CONJUNCTION WITH LOCAL LAW 10 WORK. NO CHNAGE IN USE EGRESS OR OCCUPANCY IS INVOLVED WITH THIS APPL.",
+    "evidence": "",
     "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100803953%27",
     "lifecycle": [
       {
         "item_id": "dob-job-100803953",
         "date": "1994-04-14",
         "state": "scheduled",
-        "excerpt": "ERECT DEBRIS CHUTE 40FT HIGH IN CONJUNCTION WITH LOCAL LAW 10 WORK. NO CHNAGE IN USE EGRESS OR OCCUPANCY IS INVOLVED WITH THIS APPL."
+        "excerpt": ""
       }
     ],
     "aliases": [
@@ -184,14 +184,14 @@
     "address": "Address unresolved",
     "status": "scheduled",
     "confidence": 82,
-    "evidence": "ERECT APPROX 30 FT OF HEAVY DUTY SIDE WALK SHED BSA NO 351-74 SM IN CONJ.WITH LL10 WORK. NO CHANGE IN USE EGRESS OR OCCUPANCY IS INVOLVED AND WILL COMPLY WITH LL33/91.",
+    "evidence": "",
     "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100803971%27",
     "lifecycle": [
       {
         "item_id": "dob-job-100803971",
         "date": "1994-04-14",
         "state": "scheduled",
-        "excerpt": "ERECT APPROX 30 FT OF HEAVY DUTY SIDE WALK SHED BSA NO 351-74 SM IN CONJ.WITH LL10 WORK. NO CHANGE IN USE EGRESS OR OCCUPANCY IS INVOLVED AND WILL COMPLY WITH LL33/91."
+        "excerpt": ""
       }
     ],
     "aliases": [
@@ -216,20 +216,20 @@
     "address": "845 3 AVENUE",
     "status": "closed",
     "confidence": 99,
-    "evidence": "DEMOLISH AND CONTRUCT NEW INTERIOR PARTITIONS AND HUNG CEILIN AT 5TH FLOOR AS SHOWN. NO CHANGE IN USE, OCCUPANCY OR EGRESS.",
+    "evidence": "",
     "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100803864%27",
     "lifecycle": [
       {
         "item_id": "dob-job-100803864",
         "date": "1994-05-03",
         "state": "scheduled",
-        "excerpt": "MODIFICATION TO EXISTING MECHANICAL VENTILATION SYSTEM AND PLUMBING SYSTEM AT 5TH FLOOR AS SHOWN. NO CHANGE IN USE, OCCUPANCY OR EGRESS."
+        "excerpt": ""
       },
       {
         "item_id": "dob-job-100803864",
         "date": "1994-07-19",
         "state": "closed",
-        "excerpt": "DEMOLISH AND CONTRUCT NEW INTERIOR PARTITIONS AND HUNG CEILIN AT 5TH FLOOR AS SHOWN. NO CHANGE IN USE, OCCUPANCY OR EGRESS."
+        "excerpt": ""
       }
     ],
     "aliases": [
@@ -255,20 +255,20 @@
     "address": "275 MADISON AVENUE",
     "status": "closed",
     "confidence": 99,
-    "evidence": "CONSTRUCTION OF NEW PARTITIONS AND HUNG CEILING AS SHOWN. NO CHANGE IN USE, OCCUPANCY OR EGRESS",
+    "evidence": "",
     "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100807548%27",
     "lifecycle": [
       {
         "item_id": "dob-job-100807548",
         "date": "1994-05-12",
         "state": "scheduled",
-        "excerpt": "MODIFY EXISTING HVAC SYSTEM AND INSTALL NEW PLUMBING FIXTURES AS SHOWN NO CHANGE IN USE, OCCUPANCY OR EGRESS."
+        "excerpt": ""
       },
       {
         "item_id": "dob-job-100807548",
         "date": "1994-07-27",
         "state": "closed",
-        "excerpt": "CONSTRUCTION OF NEW PARTITIONS AND HUNG CEILING AS SHOWN. NO CHANGE IN USE, OCCUPANCY OR EGRESS"
+        "excerpt": ""
       }
     ],
     "aliases": [
@@ -294,14 +294,14 @@
     "address": "747 THIRD AVENUE",
     "status": "closed",
     "confidence": 99,
-    "evidence": "PROPOSED TO DEMOLISH EXISTING PARTITIONS  AND DOORS ON THE 4TH FLR. PROP SED TO ERECT NEW PARTITIONS, CEILING AND DOORS. NO CHANGE TO USE, EGRESS OR OCCU ANCY",
+    "evidence": "",
     "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100804612%27",
     "lifecycle": [
       {
         "item_id": "dob-job-100804612",
         "date": "1994-05-16",
         "state": "closed",
-        "excerpt": "PROPOSED TO DEMOLISH EXISTING PARTITIONS  AND DOORS ON THE 4TH FLR. PROP SED TO ERECT NEW PARTITIONS, CEILING AND DOORS. NO CHANGE TO USE, EGRESS OR OCCU ANCY"
+        "excerpt": ""
       }
     ],
     "aliases": [
@@ -326,14 +326,14 @@
     "address": "22 EAST   38 STREET",
     "status": "approved",
     "confidence": 99,
-    "evidence": "FILING HEREWITH FIRE PROTECTION PLAN.",
+    "evidence": "",
     "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100804257%27",
     "lifecycle": [
       {
         "item_id": "dob-job-100804257",
         "date": "1994-06-02",
         "state": "approved",
-        "excerpt": "FILING HEREWITH FIRE PROTECTION PLAN."
+        "excerpt": ""
       }
     ],
     "aliases": [
@@ -358,20 +358,20 @@
     "address": "333 EAST   38 STREET",
     "status": "closed",
     "confidence": 99,
-    "evidence": "PARTITION &amp; HVAC MODIFICATION ON PART OF 8TH FL. NO CHANGE TO USE EGRESS OR OCCUPANCY.",
+    "evidence": "",
     "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100804382%27",
     "lifecycle": [
       {
         "item_id": "dob-job-100804391",
         "date": "1994-08-10",
         "state": "scheduled",
-        "excerpt": "RELOCATED SPRINKLER HEADS ON PART OF THE 8TH FLOOR."
+        "excerpt": ""
       },
       {
         "item_id": "dob-job-100804391",
         "date": "1995-01-31",
         "state": "closed",
-        "excerpt": "PARTITION &amp; HVAC MODIFICATION ON PART OF 8TH FL. NO CHANGE TO USE EGRESS OR OCCUPANCY."
+        "excerpt": ""
       }
     ],
     "aliases": [
@@ -399,14 +399,14 @@
     "address": "641 LEXINGTON AVENUE",
     "status": "closed",
     "confidence": 99,
-    "evidence": "ADDITIONS TO CLASS \"E\" SYSTEM:  LOCAL LA W #58; DUCT DETECTOR; DOOR RELE SE ; AREA DETECTORS.",
+    "evidence": "",
     "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=job__%3D%27100804587%27",
     "lifecycle": [
       {
         "item_id": "dob-job-100804587",
         "date": "1996-02-09",
         "state": "closed",
-        "excerpt": "ADDITIONS TO CLASS \"E\" SYSTEM:  LOCAL LA W #58; DUCT DETECTOR; DOOR RELE SE ; AREA DETECTORS."
+        "excerpt": ""
       }
     ],
     "aliases": [
